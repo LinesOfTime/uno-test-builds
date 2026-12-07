@@ -9,3 +9,5 @@
 - [Предыдущие выпуски](https://github.com/LinesOfTime/uno-test-builds/releases)
 
 Распакуйте весь ZIP в отдельную папку и запустите `Indexator/Indexator.exe`. Установка Python не требуется. Для проверки импорта и массовых изменений используйте копию проекта или учебный пример.
+
+**При первом запуске Windows может показать предупреждение SmartScreen.** Тестовый EXE выпущен без цифровой подписи. Инструкция и SHA-256 ZIP есть на [странице выпуска](https://github.com/LinesOfTime/uno-test-builds/releases/tag/app-test-2026.12.07).
